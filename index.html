@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PolkiDots⋆˚࿔</title>
+  <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+  <style>
+    body {
+        background: #090F15; 
+        font-family: "Varela Round", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+        margin: 0;
+        padding: 40px 0;
+        color: #262E36;
+    }
+
+    .container {
+        width: 700px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card {
+        background: #ecece7;
+        padding: 25px 30px;
+        border-radius: 12px;
+        box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+    }
+    input {
+        border: 2px solid #2f4156;
+        border-radius: 6px;
+         padding: 12px;  
+        margin: 2px 0 4px 0;
+        width: 35%;
+        text-align: center;
+        background: #ffffff;
+        font-size: 16px;
+
+    }
+    .card p {
+        margin: 5px 0;
+        font-size: 16px;
+        color: #2f4156;
+    }
+
+    h2 {
+        margin-top: 0;
+        margin-bottom: 12px;
+        font-size: 20px;
+        color: #2f4156;
+        border-bottom: 2px solid #d1ccc4;
+        padding-bottom: 4px;
+    }
+    label {
+      color: #2f4156;
+      font-weight: bold;
+      margin-top: 10px;
+      align-self: flex-start;
+      margin-left: 15%;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;      
+     }
+    button {
+        font-family: "Varela Round", sans-serif;
+        background: #ffffff;
+        border: none;
+        padding: 5px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: bold;
+        color: #333;
+        margin-top: 1px;
+        transition: 0.2s;
+    }
+
+    button:hover {
+      background: #2f4156;
+      transform: scale(1.05); 
+      color: #ffffff;
+    }
+   
+
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="card">
+      <h2>Polkidot Products</h2>
+      <ul id="brand_product_list"></ul>
+        <li>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="Bubble Pop Cleanser" id="Bubble Pop Cleanser" >
+                    <label class="form-check-label" for="Bubble Pop Cleanser">
+                    Bubble Pop Cleanser - $20
+                </label>
+            </div>
+        </li>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="Morning Dew Serum" id="Morning Dew Serum" >
+                    <label class="form-check-label" for="Morning Dew Serum">
+                    Morning Dew Serum - $30
+                </label>
+            </div>
+        </li>
+        <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="Cloud Cream Moisturizer" id="Cloud Cream Moisturizer" >
+                    <label class="form-check-label" for="Cloud Cream Moisturizer">
+                    Cloud Cream Moisturizer - $45
+                </label>
+            </div>
+        </li>
+
+
+        </li>
+
+    </div>
+
+    <div class="card">
+      <h2>Customer Details</h2>
+      <p>Please fill every container.</p>
+      <ul id="customer_details"></ul>
+
+
+      <input type="text"id="customer_name" placeholder="Name">
+      <br><br>
+      <input type="number"id="phone_number" placeholder="Phone Number"  >
+      <br><br>
+      <input type="text"id="delivery_address" placeholder="Delivery Address">
+      <br><br>
+      <button id="generate-btn" py-click="generate_message">Order</button>
+    </div>
+
+    <div class="card">
+      <h2>Order Summary</h2>
+      <p>Your order summary will appear below:</p>
+      <br>
+    <div id="output"></div>
+    </div>
+    </div>
+
+
+  <py-script src="main.py"></py-script>
+  
+</body>
+</html>
+    
+</body>
+</html>
